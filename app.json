@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "AquinoDev",
+    "slug": "aquinodev-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aquinodev.app"
+    },
+    "android": {
+      "package": "com.aquinodev.app"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "cad13b76-95f9-41a7-bec3-f086956155b4"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/cad13b76-95f9-41a7-bec3-f086956155b4"
+    }
+  }
+}

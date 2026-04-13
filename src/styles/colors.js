@@ -1,0 +1,15 @@
+export const colors = {
+  neon: '#00f5ff',
+  neon2: '#7b2fff',
+  neon3: '#ff2f7b',
+  gold: '#ffd700',
+  green: '#25d366',
+  bg: '#020408',
+  bg2: '#060d1a',
+  bg3: '#0a1628',
+  glass: 'rgba(0,245,255,0.05)',
+  glassBorder: 'rgba(0,245,255,0.15)',
+  text: '#e8f4ff',
+  muted: 'rgba(232,244,255,0.55)',
+  white: '#ffffff',
+};
